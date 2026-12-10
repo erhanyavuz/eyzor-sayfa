@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>EyZor · Gizlilik politikası</title>
+<meta name="description" content="EyZor gizlilik politikası / privacy policy.">
+<link rel="stylesheet" href="stil.css">
+</head>
+<body>
+<main>
+<p><a href="./">← EyZor</a></p>
+<h1>Gizlilik politikası</h1>
+<p class="alt">Son güncelleme: 10 Aralık 2026 · <a href="#en">English</a></p>
+
+<h2>Özet</h2>
+<p>EyZor'un geliştiricisinin bir sunucusu yoktur. Uygulama geliştiriciye hiçbir veri göndermez; reklam, izleme ve kullanım ölçümü
+içermez. Takiplerin telefonunda durur.</p>
+
+<h2>Telefonda saklananlar</h2>
+<p>Takip ettiğin sayfalar, okunan fiyatlar ve geçmişleri, kontrol günlüğü, ayarlar, site logoları ve sitelere giriş yaptıysan o
+sitelerin çerezleri telefonda, uygulamanın kendi alanında saklanır. Yapay zekâ ve güncelleme anahtarları telefonun güvenli anahtar
+deposuyla şifreli saklanır. Uygulamayı kaldırınca uygulamanın kendi verileri silinir.</p>
+
+<h2>Takip edilen siteler</h2>
+<p>EyZor, takip etmeyi seçtiğin sayfaları seçtiğin sıklıkta ve saatlerde telefondan, sıradan bir tarayıcı gibi açar ve okur. Bu
+siteler telefonunun IP adresini ve tarayıcı bilgisini, açtığın her sitede olduğu gibi görür. Site logosu, sitenin kendi adresinden
+indirilir.</p>
+
+<h2>Google hesabı ve Google Drive</h2>
+<ul>
+<li>Drive yedeği isteğe bağlıdır; sen açıp Google hesabını bağlamadıkça Google hesabına erişilmez.</li>
+<li>Açıldığında uygulama yalnız <code>https://www.googleapis.com/auth/drive.appdata</code> iznini ister. Bu izinle yalnız kendi gizli
+uygulama klasörünü görür; Drive'daki başka dosyalarını göremez, okuyamaz, değiştiremez.</li>
+<li>Bu klasöre yedek dosyaları yazılır: takiplerin (geçmiş ve günlük dahil), ayarların, seçtiğin simgeler ve site logoları; uygulamaya
+girdiğin anahtarlar da (Claude / Gemini API anahtarı, güncelleme için GitHub anahtarı), yeniden kurulumda yeniden girmen gerekmesin
+diye. Sitelere giriş çerezleri yedeğe girmez. Amaç yalnız yedeklemek ve uygulamayı yeniden kurduğunda ya da telefon değiştirdiğinde
+bunları geri yüklemektir. En eski yedekler, ayarda seçtiğin sayıyı aşınca silinir.</li>
+<li>Dosya telefondan çıkmadan önce senin belirlediğin yedek parolasıyla şifrelenir (AES-256-GCM). Otomatik yedek sen yokken
+çalışabilsin diye parola telefonda, telefonun güvenli anahtar deposuyla şifreli saklanır; hiçbir yere gönderilmez. Unutulursa yedek
+başka telefonda açılamaz.</li>
+<li>Google hesabından alınan veriler ve erişim belirteçleri geliştiriciye, reklam ağlarına ya da başka bir üçüncü tarafa aktarılmaz,
+satılmaz; reklam için ya da yapay zekâ modeli eğitmek için kullanılmaz. Erişim belirteçleri hiçbir yapay zekâ sağlayıcısına
+gönderilmez.</li>
+<li>EyZor'un Google API'lerinden aldığı bilgileri kullanması ve aktarması,
+<a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Hizmetleri Kullanıcı Verileri Politikası</a>'na,
+Sınırlı Kullanım koşulları dahil, uyar.</li>
+</ul>
+
+<h2>İsteğe bağlı özellikler</h2>
+<p>Aşağıdakiler varsayılan olarak kapalıdır ve yalnız sen açarsan çalışır:</p>
+<ul>
+<li><b>Yapay zekâ:</b> kendi Anthropic (Claude) ya da Google (Gemini) API anahtarınla çalışır. Yalnız açtığın işlem için gereken
+sayfa içeriği (takip edilen bölümün metni, seçtiğin bölümün temizlenmiş HTML'i ya da ürün adı) doğrudan o sağlayıcıya gider ve onun
+koşullarına göre işlenir. Çerezler ve giriş bilgileri gönderilmez.</li>
+<li><b>Klasöre otomatik yedek:</b> seçtiğin telefon klasörüne haftada bir takip listesinin şifresiz bir kopyası yazılır.</li>
+<li><b>Paylaşım:</b> bir takibi bağlantı ya da QR kodu olarak paylaşırsan yalnız sayfa adresi ve takip ayarları paylaşılır.</li>
+</ul>
+
+<h2>Diğer ağ bağlantıları</h2>
+<ul>
+<li>Uygulama yeni sürüm olup olmadığına bakmak için GitHub'a bağlanır. Bu istekte takip bilgisi ya da Google hesabı bilgisi
+gönderilmez.</li>
+</ul>
+
+<h2>Verilerini silme ve izni geri alma</h2>
+<ul>
+<li>Uygulamada Ayarlar › Yedek ve paylaşım › Google Drive yedeği › Bağlantıyı kes: bu telefondaki Drive izni geri alınır.</li>
+<li>Google hesabında <a href="https://myaccount.google.com/connections">Üçüncü taraf bağlantıları</a> sayfasından EyZor'un erişimini
+kaldırabilirsin.</li>
+<li>Google Drive › Ayarlar › Uygulamaları yönet bölümünden uygulamanın gizli klasöründeki yedekleri silebilirsin.</li>
+<li>Uygulamanın telefondaki kendi verileri uygulama kaldırılınca silinir.</li>
+</ul>
+
+<h2>İletişim</h2>
+<p>Sorular için: <a href="https://github.com/erhanyavuz/eyzor-sayfa/issues">github.com/erhanyavuz/eyzor-sayfa/issues</a></p>
+
+<hr>
+
+<h1 id="en">Privacy policy</h1>
+<p class="alt">Last updated: 10 December 2026</p>
+
+<h2>Summary</h2>
+<p>The developer of EyZor runs no server. The app sends no data to the developer and contains no ads, tracking or analytics. Your
+trackers stay on your phone.</p>
+
+<h2>Data stored on the phone</h2>
+<p>The pages you track, the prices read and their history, the check log, settings, site logos and, if you signed in to a site, that
+site's cookies are kept on the phone in the app's own storage. AI and update keys are stored encrypted with the phone's secure key
+store. The app's own data is deleted when the app is uninstalled.</p>
+
+<h2>Tracked sites</h2>
+<p>EyZor opens and reads the pages you choose to track, from the phone, at the frequency and hours you set, like an ordinary browser.
+Those sites see your phone's IP address and browser details, as with any site you open. A site's logo is downloaded from the site
+itself.</p>
+
+<h2>Google account and Google Drive</h2>
+<ul>
+<li>Drive backup is optional; the app does not access a Google account unless you turn it on and connect your account.</li>
+<li>When it is on, the app requests only the <code>https://www.googleapis.com/auth/drive.appdata</code> scope. With it the app can see
+only its own hidden app data folder; it cannot see, read or change any other file in your Drive.</li>
+<li>Backup files are written to that folder: your trackers (including history and log), settings, the icons you chose and site logos,
+and the keys you entered in the app (Claude / Gemini API key, GitHub key for updates) so you do not have to enter them again after a
+reinstall. Site sign-in cookies are not included. The sole purpose is backup and restoring them when you reinstall the app or change
+phones. The oldest backups are deleted once the number you choose in settings is exceeded.</li>
+<li>The file is encrypted on the phone with a backup passphrase you choose (AES-256-GCM) before it leaves the phone. So that automatic
+backup can run while you are away, the passphrase is stored on the phone, encrypted with the phone's secure key store; it is never sent
+anywhere. If it is forgotten, the backup cannot be opened on another phone.</li>
+<li>Data received from your Google account and access tokens are not transferred or sold to the developer, ad networks or any other
+third party, and are not used for advertising or to train AI models. Access tokens are never sent to any AI provider.</li>
+<li>EyZor's use and transfer of information received from Google APIs adheres to the
+<a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the
+Limited Use requirements.</li>
+</ul>
+
+<h2>Optional features</h2>
+<p>The following are off by default and run only if you turn them on:</p>
+<ul>
+<li><b>AI:</b> works with your own Anthropic (Claude) or Google (Gemini) API key. Only the page content needed for the action you turn
+on (the text of the tracked section, the cleaned HTML of a section you selected, or a product name) goes directly to that provider and is
+processed under its terms. Cookies and sign-in details are never sent.</li>
+<li><b>Automatic folder backup:</b> once a week an unencrypted copy of the tracker list is written to a phone folder you choose.</li>
+<li><b>Sharing:</b> if you share a tracker as a link or QR code, only the page address and the tracker's settings are shared.</li>
+</ul>
+
+<h2>Other network connections</h2>
+<ul>
+<li>The app connects to GitHub to check for a new version. No tracker or Google account information is sent in that request.</li>
+</ul>
+
+<h2>Deleting your data and revoking access</h2>
+<ul>
+<li>In the app, Settings › Backup and sharing › Google Drive backup › Disconnect revokes Drive access on this phone.</li>
+<li>You can remove EyZor's access on the <a href="https://myaccount.google.com/connections">Third-party connections</a> page of your
+Google account.</li>
+<li>You can delete the backups in the app's hidden folder in Google Drive › Settings › Manage apps.</li>
+<li>The app's own data on the phone is deleted when the app is uninstalled.</li>
+</ul>
+
+<h2>Contact</h2>
+<p>For questions: <a href="https://github.com/erhanyavuz/eyzor-sayfa/issues">github.com/erhanyavuz/eyzor-sayfa/issues</a></p>
+
+<footer>
+<a href="./">EyZor</a> · <a href="kosullar.html">Kullanım koşulları · Terms of service</a>
+</footer>
+</main>
+</body>
+</html>
